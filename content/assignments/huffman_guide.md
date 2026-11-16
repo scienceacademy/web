@@ -1,6 +1,6 @@
 ---
 title: "Huffman Encoding: Algorithm Guide"
-date: 2025-02-27T13:55:45-07:00
+date: 2026-11-11T13:55:45-07:00
 draft: true
 ---
 

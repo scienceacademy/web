@@ -1,20 +1,11 @@
 ---
 title: "Huffman Encoding: Assignment"
-date: 2025-02-27T15:55:45-07:00
+date: 2026-11-12T15:55:45-07:00
 draft: true
 ---
 
 In this assignment, you will implement Huffman coding, a lossless data compression algorithm that assigns variable-length codes to input characters based on their frequencies.
 <!--more-->
-
-## Learning Objectives
-
-In this assignment you will:
-- Understand the principles of lossless compression
-- Implement a Huffman tree data structure
-- Apply frequency analysis to text
-- Generate optimal prefix codes
-- Encode and decode text using Huffman coding
 
 ## Huffman Algorithm: Step-by-Step Description
 
