@@ -1,7 +1,7 @@
 ---
 title: "Create Task Practice"
-date: 2025-12-04T09:55:45-07:00
-draft: true
+date: 2026-12-05T09:55:45-07:00
+draft: false
 ---
 
 Write a simple program to practice for the AP Create Task.
